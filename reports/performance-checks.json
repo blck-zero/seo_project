@@ -1,0 +1,28 @@
+{
+  "layouts": [
+    {
+      "width": 390,
+      "identicalHomepage": true
+    },
+    {
+      "width": 768,
+      "identicalHomepage": true
+    },
+    {
+      "width": 1440,
+      "identicalHomepage": true
+    }
+  ],
+  "errors": [],
+  "homepage": {
+    "before": {
+      "stylesheetRequests": 1,
+      "htmlBytes": 8661
+    },
+    "after": {
+      "stylesheetRequests": 0,
+      "htmlBytes": 27578
+    }
+  },
+  "routeChecks": 33
+}
