@@ -1,0 +1,273 @@
+{
+  "pages": 7,
+  "issues": 48,
+  "errors": [
+    {
+      "page": "/complexity-basics/",
+      "issue": "Broken internal link: /faq/"
+    },
+    {
+      "page": "/complexity-basics/",
+      "issue": "Broken internal link: /about/"
+    },
+    {
+      "page": "/complexity-basics/",
+      "issue": "Broken internal link: /updates/"
+    },
+    {
+      "page": "/complexity-basics/",
+      "issue": "Broken internal link: /faq/"
+    },
+    {
+      "page": "/complexity-basics/",
+      "issue": "Broken internal link: /about/"
+    },
+    {
+      "page": "/complexity-basics/",
+      "issue": "Broken internal link: /updates/"
+    },
+    {
+      "page": "/dsa-resources/",
+      "issue": "Broken internal link: /faq/"
+    },
+    {
+      "page": "/dsa-resources/",
+      "issue": "Broken internal link: /about/"
+    },
+    {
+      "page": "/dsa-resources/",
+      "issue": "Broken internal link: /updates/"
+    },
+    {
+      "page": "/dsa-resources/",
+      "issue": "Broken internal link: /faq/"
+    },
+    {
+      "page": "/dsa-resources/",
+      "issue": "Broken internal link: /about/"
+    },
+    {
+      "page": "/dsa-resources/",
+      "issue": "Broken internal link: /updates/"
+    },
+    {
+      "page": "/dsa-roadmap/",
+      "issue": "Broken internal link: /faq/"
+    },
+    {
+      "page": "/dsa-roadmap/",
+      "issue": "Broken internal link: /about/"
+    },
+    {
+      "page": "/dsa-roadmap/",
+      "issue": "Broken internal link: /updates/"
+    },
+    {
+      "page": "/dsa-roadmap/",
+      "issue": "Broken internal link: /faq/"
+    },
+    {
+      "page": "/dsa-roadmap/",
+      "issue": "Broken internal link: /faq/"
+    },
+    {
+      "page": "/dsa-roadmap/",
+      "issue": "Broken internal link: /faq/"
+    },
+    {
+      "page": "/dsa-roadmap/",
+      "issue": "Broken internal link: /about/"
+    },
+    {
+      "page": "/dsa-roadmap/",
+      "issue": "Broken internal link: /updates/"
+    },
+    {
+      "page": "/",
+      "issue": "Broken internal link: /faq/"
+    },
+    {
+      "page": "/",
+      "issue": "Broken internal link: /about/"
+    },
+    {
+      "page": "/",
+      "issue": "Broken internal link: /updates/"
+    },
+    {
+      "page": "/",
+      "issue": "Broken internal link: /faq/"
+    },
+    {
+      "page": "/",
+      "issue": "Broken internal link: /faq/"
+    },
+    {
+      "page": "/",
+      "issue": "Broken internal link: /faq/"
+    },
+    {
+      "page": "/",
+      "issue": "Broken internal link: /about/"
+    },
+    {
+      "page": "/",
+      "issue": "Broken internal link: /updates/"
+    },
+    {
+      "page": "/interview-preparation/",
+      "issue": "Broken internal link: /faq/"
+    },
+    {
+      "page": "/interview-preparation/",
+      "issue": "Broken internal link: /about/"
+    },
+    {
+      "page": "/interview-preparation/",
+      "issue": "Broken internal link: /updates/"
+    },
+    {
+      "page": "/interview-preparation/",
+      "issue": "Broken internal link: /faq/"
+    },
+    {
+      "page": "/interview-preparation/",
+      "issue": "Broken internal link: /about/"
+    },
+    {
+      "page": "/interview-preparation/",
+      "issue": "Broken internal link: /updates/"
+    },
+    {
+      "page": "/practice-platforms/",
+      "issue": "Broken internal link: /faq/"
+    },
+    {
+      "page": "/practice-platforms/",
+      "issue": "Broken internal link: /about/"
+    },
+    {
+      "page": "/practice-platforms/",
+      "issue": "Broken internal link: /updates/"
+    },
+    {
+      "page": "/practice-platforms/",
+      "issue": "Broken internal link: /faq/"
+    },
+    {
+      "page": "/practice-platforms/",
+      "issue": "Broken internal link: /about/"
+    },
+    {
+      "page": "/practice-platforms/",
+      "issue": "Broken internal link: /updates/"
+    },
+    {
+      "page": "/practice-problems/",
+      "issue": "Broken internal link: /faq/"
+    },
+    {
+      "page": "/practice-problems/",
+      "issue": "Broken internal link: /about/"
+    },
+    {
+      "page": "/practice-problems/",
+      "issue": "Broken internal link: /updates/"
+    },
+    {
+      "page": "/practice-problems/",
+      "issue": "Broken internal link: /faq/"
+    },
+    {
+      "page": "/practice-problems/",
+      "issue": "Broken internal link: /about/"
+    },
+    {
+      "page": "/practice-problems/",
+      "issue": "Broken internal link: /updates/"
+    },
+    {
+      "page": "site",
+      "issue": "Missing sitemap.xml"
+    },
+    {
+      "page": "site",
+      "issue": "Missing robots.txt"
+    }
+  ],
+  "inventory": [
+    {
+      "url": "/complexity-basics/",
+      "title": "Time Complexity for Beginners \u2014 Big-O Explained Simply",
+      "words": 1032,
+      "internal_links": 4,
+      "outbound_links": 0,
+      "schemas": [
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "url": "/dsa-resources/",
+      "title": "Free DSA Resources for Beginners \u2014 Checked & Curated",
+      "words": 694,
+      "internal_links": 15,
+      "outbound_links": 26,
+      "schemas": [
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "url": "/dsa-roadmap/",
+      "title": "DSA Roadmap for Beginners \u2014 Topic Order & Starter Problems",
+      "words": 2185,
+      "internal_links": 21,
+      "outbound_links": 90,
+      "schemas": [
+        "BreadcrumbList",
+        "ItemList"
+      ]
+    },
+    {
+      "url": "/",
+      "title": "DSA Starter Hub \u2014 A Beginner-Friendly Path to Learn Data Structures",
+      "words": 820,
+      "internal_links": 23,
+      "outbound_links": 2,
+      "schemas": [
+        "Organization"
+      ]
+    },
+    {
+      "url": "/interview-preparation/",
+      "title": "DSA Interview Preparation for Beginners \u2014 Checklist & Plan",
+      "words": 824,
+      "internal_links": 18,
+      "outbound_links": 1,
+      "schemas": [
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "url": "/practice-platforms/",
+      "title": "Best Websites to Practice DSA Problems \u2014 Compared for Beginners",
+      "words": 638,
+      "internal_links": 5,
+      "outbound_links": 10,
+      "schemas": [
+        "BreadcrumbList"
+      ]
+    },
+    {
+      "url": "/practice-problems/",
+      "title": "Easy DSA Problems for Beginners \u2014 Starter Set by Topic",
+      "words": 877,
+      "internal_links": 37,
+      "outbound_links": 69,
+      "schemas": [
+        "BreadcrumbList"
+      ]
+    }
+  ],
+  "homepage_html_bytes": 13422,
+  "css_bytes": 15792
+}

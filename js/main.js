@@ -1,40 +1,20 @@
-/* Navigation toggle (mobile) */
+/* Navigation stays usable with keyboard, touch, and without JavaScript. */
+document.documentElement.classList.add('js-ready');
 document.addEventListener('DOMContentLoaded', function () {
   var toggle = document.getElementById('nav-toggle');
   var menu = document.getElementById('nav-menu');
-
-  if (toggle && menu) {
-    toggle.addEventListener('click', function () {
-      var isOpen = menu.classList.toggle('is-open');
-      toggle.setAttribute('aria-expanded', String(isOpen));
-    });
-
-    /* Close menu when a link is clicked (mobile) */
-    menu.querySelectorAll('a').forEach(function (link) {
-      link.addEventListener('click', function () {
-        menu.classList.remove('is-open');
-        toggle.setAttribute('aria-expanded', 'false');
-      });
-    });
+  function setOpen(open) {
+    menu.classList.toggle('is-open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
   }
-
-  /* FAQ accordion */
-  document.querySelectorAll('.faq-question').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      var item = btn.closest('.faq-item');
-      var answer = item.querySelector('.faq-answer');
-      var isOpen = item.classList.toggle('is-open');
-      btn.setAttribute('aria-expanded', String(isOpen));
-      answer.setAttribute('aria-hidden', String(!isOpen));
+  if (toggle && menu) {
+    toggle.addEventListener('click', function () { setOpen(toggle.getAttribute('aria-expanded') !== 'true'); });
+    menu.querySelectorAll('a').forEach(function (link) { link.addEventListener('click', function () { setOpen(false); }); });
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') { setOpen(false); toggle.focus(); }
     });
-  });
-
-  /* Highlight current nav item */
-  var currentPath = window.location.pathname.replace(/\/index\.html$/, '/').replace(/\/$/, '') || '/';
-  document.querySelectorAll('.nav-menu a').forEach(function (a) {
-    var href = a.getAttribute('href').replace(/\/index\.html$/, '/').replace(/\/$/, '') || '/';
-    if (href === currentPath) {
-      a.setAttribute('aria-current', 'page');
-    }
-  });
+    document.addEventListener('click', function (event) { if (!event.target.closest('.nav-wrap')) setOpen(false); });
+    window.matchMedia('(min-width: 900px)').addEventListener('change', function () { setOpen(false); });
+  }
 });
